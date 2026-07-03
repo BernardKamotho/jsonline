@@ -29,3 +29,6 @@ console.log(fruits[3])
 console.log(fruits[5])
 
 console.log(fruits.slice(2, 5))
+
+
+// Research on Js comparison and logical operators. Check on conditional statements and looping structures in Javascript
