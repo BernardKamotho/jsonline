@@ -1,0 +1,14 @@
+// Javascript for loop
+// Loops are used to iterate through something until a condition is met
+// Structure of the for loop
+// 1 . for keayword followed by the parenthesis
+// 2 . initialization; set a condition; increment/decrement
+// 3 . Body of the for loop (statement to be printed out.)
+
+for(i = 0; i <= 10; i++){
+    console.log("The new value of i is: ", i)
+}
+
+// create a program by use of the for loop that prints out the leap years in between 2000 and 2030
+
+// research on the while loop.
